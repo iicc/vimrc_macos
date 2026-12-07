@@ -1,0 +1,34 @@
+vimrc-macos
+===============
+
+
+
+使用
+----
+    
+    cd
+    git clone https://github.com/iicc/vimrc_macos.git .vim
+    mkdir ~/.vim/bundle
+    git clone https://github.com/gmarik/Vundle.vim.git ~/.vim/bundle/Vundle.vim
+    
+    vim
+    # 在VIM 里面运行
+    :PluginInstall
+
+插件
+----
+* Neocomplcache
+* NERD_commenter
+* NERD_tree
+* TagBar
+* txtbrowser
+* solarized - 主题
+* markdown
+* emmet
+* vim-powerline
+
+快捷键
+-----
+
+* tl: 打开和关闭 TagBar
+* nt: 打开和关闭 NERD_tree 并同步显示目录
